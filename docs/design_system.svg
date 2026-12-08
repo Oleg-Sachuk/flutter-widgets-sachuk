@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dde4e1"/><stop offset="0.5" stop-color="#f4fbf8"/><stop offset="1" stop-color="#dde4e1"/></linearGradient></defs>
+<rect x="0" y="0" width="1600" height="1600" rx="0" fill="#ffffff"/>
+<g id="Title">
+<text x="60" y="70" font-family="Roboto" font-size="36" font-weight="500" fill="#171d1c" text-anchor="start">Flutter Widgets Sachuk. Design System</text>
+<text x="60" y="104" font-family="Roboto" font-size="16" font-weight="400" fill="#3f4947" text-anchor="start">Material 3, ColorScheme.fromSeed(seedColor: Colors.teal). Шрифт Roboto. Автор: Сачук Олег, AIK43</text>
+</g>
+<g id="Colors Light">
+<text x="60" y="160" font-family="Roboto" font-size="22" font-weight="500" fill="#171d1c" text-anchor="start">Кольори. Світла тема</text>
+<rect x="60" y="176" width="130" height="90" rx="12" fill="#006A60"/>
+<text x="72" y="228" font-family="Roboto" font-size="22" font-weight="500" fill="#FFFFFF" text-anchor="start">Aa</text>
+<text x="60" y="288" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">primary</text>
+<text x="60" y="306" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#006A60</text>
+<rect x="210" y="176" width="130" height="90" rx="12" fill="#9EF2E4"/>
+<text x="222" y="228" font-family="Roboto" font-size="22" font-weight="500" fill="#00201C" text-anchor="start">Aa</text>
+<text x="210" y="288" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">primaryContainer</text>
+<text x="210" y="306" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#9EF2E4</text>
+<rect x="360" y="176" width="130" height="90" rx="12" fill="#CCE8E2"/>
+<text x="372" y="228" font-family="Roboto" font-size="22" font-weight="500" fill="#334B47" text-anchor="start">Aa</text>
+<text x="360" y="288" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">secondaryContainer</text>
+<text x="360" y="306" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#CCE8E2</text>
+<rect x="510" y="176" width="130" height="90" rx="12" fill="#F4FBF8" stroke="#bec9c6" stroke-width="1"/>
+<text x="522" y="228" font-family="Roboto" font-size="22" font-weight="500" fill="#171D1C" text-anchor="start">Aa</text>
+<text x="510" y="288" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">surface</text>
+<text x="510" y="306" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#F4FBF8</text>
+<rect x="660" y="176" width="130" height="90" rx="12" fill="#EFF5F2" stroke="#bec9c6" stroke-width="1"/>
+<text x="672" y="228" font-family="Roboto" font-size="22" font-weight="500" fill="#171D1C" text-anchor="start">Aa</text>
+<text x="660" y="288" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">surfaceContainerLow</text>
+<text x="660" y="306" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#EFF5F2</text>
+<rect x="810" y="176" width="130" height="90" rx="12" fill="#BA1A1A"/>
+<text x="822" y="228" font-family="Roboto" font-size="22" font-weight="500" fill="#FFFFFF" text-anchor="start">Aa</text>
+<text x="810" y="288" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">error</text>
+<text x="810" y="306" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#BA1A1A</text>
+<rect x="960" y="176" width="130" height="90" rx="12" fill="#009688"/>
+<text x="972" y="228" font-family="Roboto" font-size="22" font-weight="500" fill="#FFFFFF" text-anchor="start">Aa</text>
+<text x="960" y="288" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">seed teal</text>
+<text x="960" y="306" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#009688</text>
+</g>
+<g id="Colors Dark">
+<text x="60" y="350" font-family="Roboto" font-size="22" font-weight="500" fill="#171d1c" text-anchor="start">Кольори. Темна тема</text>
+<rect x="60" y="366" width="130" height="90" rx="12" fill="#82D5C8"/>
+<text x="72" y="418" font-family="Roboto" font-size="22" font-weight="500" fill="#003731" text-anchor="start">Aa</text>
+<text x="60" y="478" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">primary</text>
+<text x="60" y="496" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#82D5C8</text>
+<rect x="210" y="366" width="130" height="90" rx="12" fill="#005048"/>
+<text x="222" y="418" font-family="Roboto" font-size="22" font-weight="500" fill="#9EF2E4" text-anchor="start">Aa</text>
+<text x="210" y="478" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">primaryContainer</text>
+<text x="210" y="496" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#005048</text>
+<rect x="360" y="366" width="130" height="90" rx="12" fill="#334B47"/>
+<text x="372" y="418" font-family="Roboto" font-size="22" font-weight="500" fill="#CCE8E2" text-anchor="start">Aa</text>
+<text x="360" y="478" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">secondaryContainer</text>
+<text x="360" y="496" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#334B47</text>
+<rect x="510" y="366" width="130" height="90" rx="12" fill="#0E1513"/>
+<text x="522" y="418" font-family="Roboto" font-size="22" font-weight="500" fill="#DDE4E1" text-anchor="start">Aa</text>
+<text x="510" y="478" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">surface</text>
+<text x="510" y="496" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#0E1513</text>
+<rect x="660" y="366" width="130" height="90" rx="12" fill="#161D1C"/>
+<text x="672" y="418" font-family="Roboto" font-size="22" font-weight="500" fill="#DDE4E1" text-anchor="start">Aa</text>
+<text x="660" y="478" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">surfaceContainerLow</text>
+<text x="660" y="496" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#161D1C</text>
+<rect x="810" y="366" width="130" height="90" rx="12" fill="#FFB4AB"/>
+<text x="822" y="418" font-family="Roboto" font-size="22" font-weight="500" fill="#690005" text-anchor="start">Aa</text>
+<text x="810" y="478" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">error</text>
+<text x="810" y="496" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#FFB4AB</text>
+<rect x="960" y="366" width="130" height="90" rx="12" fill="#1A2120"/>
+<text x="972" y="418" font-family="Roboto" font-size="22" font-weight="500" fill="#DDE4E1" text-anchor="start">Aa</text>
+<text x="960" y="478" font-family="Roboto" font-size="13" font-weight="500" fill="#171d1c" text-anchor="start">surfaceContainer</text>
+<text x="960" y="496" font-family="Roboto" font-size="13" font-weight="400" fill="#3f4947" text-anchor="start">#1A2120</text>
+</g>
+<g id="Typography">
+<text x="1140" y="160" font-family="Roboto" font-size="22" font-weight="500" fill="#171d1c" text-anchor="start">Типографіка</text>
+<text x="1140" y="200" font-family="Roboto" font-size="24" font-weight="400" fill="#171d1c" text-anchor="start">Вітаю, Олег Сачук!</text>
+<text x="1140" y="218" font-family="Roboto" font-size="12" font-weight="400" fill="#6f7977" text-anchor="start">headlineSmall  24 / 32  weight 400</text>
+<text x="1140" y="252" font-family="Roboto" font-size="22" font-weight="400" fill="#171d1c" text-anchor="start">Обрані товари</text>
+<text x="1140" y="270" font-family="Roboto" font-size="12" font-weight="400" fill="#6f7977" text-anchor="start">titleLarge  22 / 28  weight 400</text>
+<text x="1140" y="304" font-family="Roboto" font-size="16" font-weight="500" fill="#171d1c" text-anchor="start">Смарт-годинник</text>
+<text x="1140" y="322" font-family="Roboto" font-size="12" font-weight="400" fill="#6f7977" text-anchor="start">titleMedium  16 / 24  weight 500</text>
+<text x="1140" y="356" font-family="Roboto" font-size="16" font-weight="400" fill="#171d1c" text-anchor="start">oleh.sachuk@example.com</text>
+<text x="1140" y="374" font-family="Roboto" font-size="12" font-weight="400" fill="#6f7977" text-anchor="start">bodyLarge  16 / 24  weight 400</text>
+<text x="1140" y="408" font-family="Roboto" font-size="14" font-weight="400" fill="#171d1c" text-anchor="start">Студент групи AIK43</text>
+<text x="1140" y="426" font-family="Roboto" font-size="12" font-weight="400" fill="#6f7977" text-anchor="start">bodyMedium  14 / 20  weight 400</text>
+<text x="1140" y="460" font-family="Roboto" font-size="12" font-weight="400" fill="#171d1c" text-anchor="start">Годинник з пульсометром і GPS</text>
+<text x="1140" y="478" font-family="Roboto" font-size="12" font-weight="400" fill="#6f7977" text-anchor="start">bodySmall  12 / 16  weight 400</text>
+<text x="1140" y="512" font-family="Roboto" font-size="14" font-weight="500" fill="#171d1c" text-anchor="start">Кнопки</text>
+<text x="1140" y="530" font-family="Roboto" font-size="12" font-weight="400" fill="#6f7977" text-anchor="start">labelLarge  14 / 20  weight 500</text>
+</g>
+<g id="Spacing">
+<text x="60" y="540" font-family="Roboto" font-size="22" font-weight="500" fill="#171d1c" text-anchor="start">Відступи і форми</text>
+<rect x="60" y="556" width="160" height="64" rx="16" fill="#EFF5F2"/>
+<text x="72" y="580" font-family="Roboto" font-size="18" font-weight="500" fill="#006A60" text-anchor="start">16</text>
+<text x="72" y="604" font-family="Roboto" font-size="12" font-weight="400" fill="#3f4947" text-anchor="start">padding</text>
+<rect x="235" y="556" width="160" height="64" rx="16" fill="#EFF5F2"/>
+<text x="247" y="580" font-family="Roboto" font-size="18" font-weight="500" fill="#006A60" text-anchor="start">16</text>
+<text x="247" y="604" font-family="Roboto" font-size="12" font-weight="400" fill="#3f4947" text-anchor="start">radius карток</text>
+<rect x="410" y="556" width="160" height="64" rx="16" fill="#EFF5F2"/>
+<text x="422" y="580" font-family="Roboto" font-size="18" font-weight="500" fill="#006A60" text-anchor="start">300</text>
+<text x="422" y="604" font-family="Roboto" font-size="12" font-weight="400" fill="#3f4947" text-anchor="start">висота ProductCard</text>
+<rect x="585" y="556" width="160" height="64" rx="16" fill="#EFF5F2"/>
+<text x="597" y="580" font-family="Roboto" font-size="18" font-weight="500" fill="#006A60" text-anchor="start">300 мс</text>
+<text x="597" y="604" font-family="Roboto" font-size="12" font-weight="400" fill="#3f4947" text-anchor="start">анімації</text>
+<rect x="760" y="556" width="160" height="64" rx="16" fill="#EFF5F2"/>
+<text x="772" y="580" font-family="Roboto" font-size="18" font-weight="500" fill="#006A60" text-anchor="start">600</text>
+<text x="772" y="604" font-family="Roboto" font-size="12" font-weight="400" fill="#3f4947" text-anchor="start">2 колонки від</text>
+<rect x="935" y="556" width="160" height="64" rx="16" fill="#EFF5F2"/>
+<text x="947" y="580" font-family="Roboto" font-size="18" font-weight="500" fill="#006A60" text-anchor="start">900</text>
+<text x="947" y="604" font-family="Roboto" font-size="12" font-weight="400" fill="#3f4947" text-anchor="start">3 колонки від</text>
+</g>
+<g id="Components">
+<text x="60" y="680" font-family="Roboto" font-size="22" font-weight="500" fill="#171d1c" text-anchor="start">Компоненти</text>
+<g id="CustomButton">
+<text x="60" y="716" font-family="Roboto" font-size="16" font-weight="500" fill="#171d1c" text-anchor="start">CustomButton</text>
+<rect x="60" y="730" width="160" height="40" rx="20" fill="#006A60"/>
+<text x="140.0" y="755" font-family="Roboto" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">primary</text>
+<rect x="60" y="784" width="160" height="40" rx="20" fill="#006A60"/>
+<circle cx="86" cy="804" r="7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="150.0" y="809" font-family="Roboto" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">primary</text>
+<rect x="60" y="838" width="160" height="40" rx="20" fill="#006A60"/>
+<path d="M 82 858 A 8 8 0 1 1 90 866" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+<text x="150.0" y="863" font-family="Roboto" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">primary</text>
+<rect x="240" y="730" width="160" height="40" rx="20" fill="#CCE8E2"/>
+<text x="320.0" y="755" font-family="Roboto" font-size="14" font-weight="500" fill="#334B47" text-anchor="middle">secondary</text>
+<rect x="240" y="784" width="160" height="40" rx="20" fill="#CCE8E2"/>
+<circle cx="266" cy="804" r="7" fill="none" stroke="#334B47" stroke-width="2"/>
+<text x="330.0" y="809" font-family="Roboto" font-size="14" font-weight="500" fill="#334B47" text-anchor="middle">secondary</text>
+<rect x="240" y="838" width="160" height="40" rx="20" fill="#CCE8E2"/>
+<path d="M 262 858 A 8 8 0 1 1 270 866" fill="none" stroke="#334B47" stroke-width="2.5" stroke-linecap="round"/>
+<text x="330.0" y="863" font-family="Roboto" font-size="14" font-weight="500" fill="#334B47" text-anchor="middle">secondary</text>
+<rect x="420" y="730" width="160" height="40" rx="20" fill="#BA1A1A"/>
+<text x="500.0" y="755" font-family="Roboto" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">danger</text>
+<rect x="420" y="784" width="160" height="40" rx="20" fill="#BA1A1A"/>
+<circle cx="446" cy="804" r="7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="510.0" y="809" font-family="Roboto" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">danger</text>
+<rect x="420" y="838" width="160" height="40" rx="20" fill="#BA1A1A"/>
+<path d="M 442 858 A 8 8 0 1 1 450 866" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+<text x="510.0" y="863" font-family="Roboto" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">danger</text>
+<rect x="600.5" y="730.5" width="159" height="39" rx="20" fill="none" stroke="#6F7977" stroke-width="1"/>
+<text x="680.0" y="755" font-family="Roboto" font-size="14" font-weight="500" fill="#006A60" text-anchor="middle">outline</text>
+<rect x="600.5" y="784.5" width="159" height="39" rx="20" fill="none" stroke="#6F7977" stroke-width="1"/>
+<circle cx="626" cy="804" r="7" fill="none" stroke="#006A60" stroke-width="2"/>
+<text x="690.0" y="809" font-family="Roboto" font-size="14" font-weight="500" fill="#006A60" text-anchor="middle">outline</text>
+<rect x="600.5" y="838.5" width="159" height="39" rx="20" fill="none" stroke="#6F7977" stroke-width="1"/>
+<path d="M 622 858 A 8 8 0 1 1 630 866" fill="none" stroke="#006A60" stroke-width="2.5" stroke-linecap="round"/>
+<text x="690.0" y="863" font-family="Roboto" font-size="14" font-weight="500" fill="#006A60" text-anchor="middle">outline</text>
+<text x="790" y="755" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">звичайна</text>
+<text x="790" y="809" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">з іконкою</text>
+<text x="790" y="863" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">isLoading</text>
+</g>
+<g id="ProfileWidget">
+<text x="60" y="930" font-family="Roboto" font-size="16" font-weight="500" fill="#171d1c" text-anchor="start">ProfileWidget</text>
+<rect x="60" y="944" width="340" height="76" rx="16" fill="#EFF5F2"/>
+<circle cx="104" cy="982" r="22" fill="#006A60"/>
+<text x="104" y="988" font-family="Roboto" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">ОС</text>
+<text x="140" y="976" font-family="Roboto" font-size="16" font-weight="500" fill="#171d1c" text-anchor="start">Олег Сачук</text>
+<text x="140" y="998" font-family="Roboto" font-size="14" font-weight="400" fill="#3f4947" text-anchor="start">oleh.sachuk@example.com</text>
+<text x="60" y="1040" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">isCompact: true</text>
+<rect x="440" y="944" width="320" height="250" rx="16" fill="#EFF5F2"/>
+<circle cx="600" cy="1004" r="44" fill="#006A60"/>
+<text x="600" y="1015" font-family="Roboto" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">ОС</text>
+<text x="600" y="1078" font-family="Roboto" font-size="24" font-weight="400" fill="#171D1C" text-anchor="middle">Олег Сачук</text>
+<text x="600" y="1102" font-family="Roboto" font-size="16" font-weight="400" fill="#3f4947" text-anchor="middle">oleh.sachuk@example.com</text>
+<text x="600" y="1124" font-family="Roboto" font-size="14" font-weight="400" fill="#3f4947" text-anchor="middle">Студент групи AIK43</text>
+<rect x="540.5" y="1140.5" width="119" height="35" rx="18" fill="none" stroke="#6F7977" stroke-width="1"/>
+<text x="600" y="1163" font-family="Roboto" font-size="14" font-weight="500" fill="#006A60" text-anchor="middle">Редагувати</text>
+<text x="440" y="1214" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">isCompact: false</text>
+</g>
+<g id="AnimatedCounter">
+<text x="820" y="930" font-family="Roboto" font-size="16" font-weight="500" fill="#171d1c" text-anchor="start">AnimatedCounter</text>
+<rect x="820" y="944" width="240" height="250" rx="16" fill="#EFF5F2"/>
+<circle cx="940" cy="1030" r="55" fill="none" stroke="#DDE4E1" stroke-width="10"/>
+<path d="M 940 975 A 55 55 0 0 1 992.3 1047.0" fill="none" stroke="#006A60" stroke-width="10" stroke-linecap="round"/>
+<text x="940" y="1044" font-family="Roboto" font-size="40" font-weight="700" fill="#006A60" text-anchor="middle">3</text>
+<text x="940" y="1112" font-family="Roboto" font-size="14" font-weight="400" fill="#171D1C" text-anchor="middle">Ціль: 10</text>
+<circle cx="900" cy="1152" r="22" fill="#9EF2E4"/>
+<text x="900" y="1159" font-family="Roboto" font-size="22" font-weight="400" fill="#00201C" text-anchor="middle">−</text>
+<circle cx="980" cy="1152" r="22" fill="#9EF2E4"/>
+<text x="980" y="1159" font-family="Roboto" font-size="22" font-weight="400" fill="#00201C" text-anchor="middle">+</text>
+<rect x="1080" y="944" width="240" height="250" rx="16" fill="#EFF5F2"/>
+<circle cx="1200" cy="1030" r="55" fill="none" stroke="#DDE4E1" stroke-width="10"/>
+<path d="M 1200 975 A 55 55 0 1 1 1199.7 975.0" fill="none" stroke="#BA1A1A" stroke-width="10" stroke-linecap="round"/>
+<text x="1200" y="1044" font-family="Roboto" font-size="40" font-weight="700" fill="#BA1A1A" text-anchor="middle">10</text>
+<text x="1200" y="1112" font-family="Roboto" font-size="14" font-weight="500" fill="#BA1A1A" text-anchor="middle">Максимум!</text>
+<circle cx="1160" cy="1152" r="22" fill="#9EF2E4"/>
+<text x="1160" y="1159" font-family="Roboto" font-size="22" font-weight="400" fill="#00201C" text-anchor="middle">−</text>
+<circle cx="1240" cy="1152" r="22" fill="#DDE4E1"/>
+<text x="1240" y="1159" font-family="Roboto" font-size="22" font-weight="400" fill="#6F7977" text-anchor="middle">+</text>
+<text x="820" y="1214" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">звичайний</text>
+<text x="1080" y="1214" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">на максимумі</text>
+</g>
+<g id="ProductCard">
+<text x="60" y="1260" font-family="Roboto" font-size="16" font-weight="500" fill="#171d1c" text-anchor="start">ProductCard</text>
+<rect x="60" y="1274" width="300" height="260" rx="16" fill="#EFF5F2"/>
+<path d="M 60 1290 A 16 16 0 0 1 76 1274 L 344 1274 A 16 16 0 0 1 360 1290 L 360 1414 L 60 1414 Z" fill="#CCE8E2"/>
+<rect x="185" y="1314" width="50" height="60" rx="12" fill="none" stroke="#334B47" stroke-width="6"/>
+<text x="76" y="1442" font-family="Roboto" font-size="16" font-weight="500" fill="#171d1c" text-anchor="start">Смарт-годинник</text>
+<text x="76" y="1464" font-family="Roboto" font-size="12" font-weight="400" fill="#3f4947" text-anchor="start">Годинник з пульсометром і GPS</text>
+<text x="76" y="1504" font-family="Roboto" font-size="16" font-weight="700" fill="#006A60" text-anchor="start">3999 грн</text>
+<path d="M 300 1508 l -9 -9 a 5 5 0 0 1 9 -6 a 5 5 0 0 1 9 6 z" fill="#BA1A1A"/>
+<circle cx="334" cy="1498" r="18" fill="#006A60"/>
+<text x="334" y="1504" font-family="Roboto" font-size="18" font-weight="500" fill="#FFFFFF" text-anchor="middle">+</text>
+<text x="60" y="1556" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">звичайна</text>
+<rect x="480" y="1274" width="300" height="260" rx="16" fill="#EFF5F2"/>
+<rect x="496" y="1290" width="268" height="120" rx="8" fill="url(#shimmer)"/>
+<rect x="496" y="1426" width="140" height="18" rx="8" fill="url(#shimmer)"/>
+<rect x="496" y="1454" width="268" height="14" rx="8" fill="url(#shimmer)"/>
+<rect x="496" y="1478" width="80" height="22" rx="8" fill="url(#shimmer)"/>
+<text x="480" y="1556" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">isLoading: shimmer</text>
+<rect x="900" y="1274" width="300" height="260" rx="16" fill="#9EF2E4"/>
+<path d="M 1120 1404 l -16 -16 a 9 9 0 0 1 16 -11 a 9 9 0 0 1 16 11 z" fill="#00201C"/>
+<text x="900" y="1556" font-family="Roboto" font-size="13" font-weight="400" fill="#6f7977" text-anchor="start">свайп: фон під карткою</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNGNmNDBiMC1kOTZjLTRkYTktODFiZC03MTk0ZGMwYWE1ZDMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFAMF66LWRotLuxVCOWKj3UAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiZTM5YjIxMy03ZDRjLTQ4YTctYWEzOS03MzcxM2RkYjYzYzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoESxwA8OGBTdMbfOH/fCDlAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQKzdcpIYCxQ1EOrIxm6t5AejWlY6PHwp5MPxQ8t6RSCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaN7mNwKW8frhkxe0usrpkbAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPrDGUxZPkoX81k504U3BmKTU8OaHqjaw8VvKrFTrh3BZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GValZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA0Y2Y0MGIwLWQ5NmMtNGRhOS04MWJkLTcxOTRkYzBhYTVkMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU5MTk5ODYzLTI2NDAtNGIwMi1iNjA5LTM5ZjlmOGI1ODg5YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBArN1ykhgLFDUQ6sjGbq3kB6NaVjo8fCnkw/FDy3pFIKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggkh9/SNOjoaw7VJoJztL4Kqh6mV5L+m93CzSKJJ2jiK6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLxwZu7JJA1/b9Egir2y+jgVkWFy2KOCfpfOkFNaaH/d0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMLjLU7D7l1wLy7jMTVVT3R/CMqVYR15gzfkNzWt/UCCZJ7vDgYUhvamLAjZOM8bZyxpL9yTCrttz3hIFX5aObg=</c2pa:manifest></metadata></svg>
