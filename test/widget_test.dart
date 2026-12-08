@@ -57,5 +57,39 @@ void main() {
 
       expect(find.text('oleh.sachuk@example.com'), findsOneWidget);
     });
+
+    testWidgets('edit profile checks name and saves', (tester) async {
+      await tester.pumpWidget(const MobileWidgetsApp());
+      await tester.tap(find.text('Профіль'));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Редагувати'));
+      await tester.pumpAndSettle();
+
+      await tester.enterText(find.byType(TextField).first, '');
+      await tester.tap(find.text('Зберегти'));
+      await tester.pump();
+      expect(find.text("Ім'я не може бути порожнім"), findsOneWidget);
+
+      await tester.enterText(find.byType(TextField).first, 'Іван Петренко');
+      await tester.tap(find.text('Зберегти'));
+      await tester.pumpAndSettle();
+      expect(find.text('Іван Петренко'), findsOneWidget);
+      expect(find.byType(AlertDialog), findsNothing);
+    });
+
+    testWidgets('showcase button changes style and counts taps', (tester) async {
+      await tester.pumpWidget(const MobileWidgetsApp());
+      await tester.tap(find.text('Віджети'));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('outline'));
+      await tester.pumpAndSettle();
+      expect(find.widgetWithText(OutlinedButton, 'Натиснуто 0'), findsOneWidget);
+
+      await tester.tap(find.text('Натиснуто 0'));
+      await tester.pumpAndSettle();
+      expect(find.text('Натиснуто 1'), findsOneWidget);
+    });
   });
 }
