@@ -129,7 +129,7 @@ Web-версія на широкому екрані:
 
 - **Репозиторій:** https://github.com/Oleg-Sachuk/flutter-widgets-sachuk
 - **Live demo:** https://oleg-sachuk.github.io/flutter-widgets-sachuk/
-- **APK:** _посилання на Google Drive_
+- **APK:** https://drive.google.com/file/d/1JkPAZRCK5LMXK3iYHMbUcM0DGxrZJJqa/view?usp=drive_link
 - **Відео-демонстрація:** _посилання на YouTube/Vimeo_
 - **Figma:** _посилання на файл Figma_
 - **Архітектура:** [docs/architecture.md](docs/architecture.md)
